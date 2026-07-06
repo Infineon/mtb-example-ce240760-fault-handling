@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Configuration app="BACKEND" formatVersion="15" lastSavedWith="Configurator Backend" lastSavedWithVersion="3.60.0" toolsPackage="ModusToolbox 3.6.0" xmlns="http://cypress.com/xsd/cydesignfile_v6">
+<Configuration app="BACKEND" formatVersion="15" lastSavedWith="Configurator Backend" lastSavedWithVersion="3.70.0" toolsPackage="ModusToolbox 3.7.0" xmlns="http://cypress.com/xsd/cydesignfile_v7">
     <Devices>
         <Device mpn="CYT3DLBBHS">
             <BlockConfig>
@@ -235,12 +235,7 @@
                         <Alias value="CYBSP_MIKROBUS_INT"/>
                     </Aliases>
                 </Block>
-                <Block location="tcpwm[0].group[0].cnt[0]">
-                    <Aliases>
-                        <Alias value="TCPWM_TIMER"/>
-                    </Aliases>
-                </Block>
-                <Personality template="dap" version="2.0" instance="F_dZqgPnNBY">
+                <Personality template="dap" version="2.0" instance="s9e5F9Lq_gA">
                     <Block location="cpuss[0].dap[0]" locked="true"/>
                     <Parameters>
                         <Param id="dbgMode" value="SWD"/>
@@ -248,7 +243,7 @@
                         <Param id="traceModeSerial" value="false"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="SxECPTt1pPo">
+                <Personality template="pin" version="3.0" instance="9K9KV0xzVFA">
                     <Block location="ioss[0].port[0].pin[0]" locked="true"/>
                     <Parameters>
                         <Param id="DriveModes" value="CY_GPIO_DM_ANALOG"/>
@@ -264,7 +259,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="1CqB7xFP-YE">
+                <Personality template="pin" version="3.0" instance="nw3oe8eu2f0">
                     <Block location="ioss[0].port[0].pin[1]" locked="true"/>
                     <Parameters>
                         <Param id="DriveModes" value="CY_GPIO_DM_ANALOG"/>
@@ -280,7 +275,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="DDx9id2pwhM">
+                <Personality template="pin" version="3.0" instance="mzkR-_dU0WM">
                     <Block location="ioss[0].port[0].pin[2]" locked="true"/>
                     <Parameters>
                         <Param id="DriveModes" value="CY_GPIO_DM_ANALOG"/>
@@ -296,7 +291,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="HImC71hp7uc">
+                <Personality template="pin" version="3.0" instance="S_oLh4JU4LI">
                     <Block location="ioss[0].port[0].pin[3]" locked="true"/>
                     <Parameters>
                         <Param id="DriveModes" value="CY_GPIO_DM_ANALOG"/>
@@ -312,7 +307,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="_vm6FZ666EY">
+                <Personality template="pin" version="3.0" instance="sfVIf7Iy9u0">
                     <Block location="ioss[0].port[1].pin[0]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_LED1"/>
@@ -334,7 +329,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="4Q8rJWlX-9o">
+                <Personality template="pin" version="3.0" instance="JVzcH1TroXs">
                     <Block location="ioss[0].port[1].pin[1]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_LED2"/>
@@ -355,7 +350,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="dmBOiG9mVZI">
+                <Personality template="pin" version="3.0" instance="doW7qd0U3pA">
                     <Block location="ioss[0].port[1].pin[2]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_DEBUG_UART_RX"/>
@@ -377,7 +372,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="a1GukHuLVeU">
+                <Personality template="pin" version="3.0" instance="ACVGp5y2bOA">
                     <Block location="ioss[0].port[1].pin[3]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_DEBUG_UART_TX"/>
@@ -399,7 +394,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="JgQbz-zJ2Jw">
+                <Personality template="pin" version="3.0" instance="wyby50fBWdA">
                     <Block location="ioss[0].port[2].pin[1]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_USER_BTN1"/>
@@ -419,7 +414,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="3vQ35G5EQMo">
+                <Personality template="pin" version="3.0" instance="r-k2CO_bGgc">
                     <Block location="ioss[0].port[2].pin[4]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_SWDCK"/>
@@ -439,7 +434,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pin" version="3.0" instance="23LcC9gB5SY">
+                <Personality template="pin" version="3.0" instance="_h9L_tfB2bk">
                     <Block location="ioss[0].port[2].pin[5]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_SWDIO"/>
@@ -459,7 +454,7 @@
                         <Param id="vtrip" value="CY_GPIO_VTRIP_CMOS"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pclk_v2" version="1.0" instance="zutgD1A6vmA">
+                <Personality template="pclk_v2" version="1.0" instance="lSt4EuRRiRs">
                     <Block location="peri[0].group[0].div_8[2]" locked="true">
                         <Aliases>
                             <Alias value="CYBSP_TRACE_CLK_DIV"/>
@@ -471,15 +466,15 @@
                         <Param id="startOnReset" value="true"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pclk_v2" version="1.0" instance="4mm8upQ0QAo">
+                <Personality template="pclk_v2" version="1.0" instance="mo1TETsVFEg">
                     <Block location="peri[0].group[0].div_16[0]" locked="true"/>
                     <Parameters>
                         <Param id="fracDivider" value="0"/>
-                        <Param id="intDivider" value="1"/>
+                        <Param id="intDivider" value="8000"/>
                         <Param id="startOnReset" value="true"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pclk_v2" version="1.0" instance="VlJGVltbBNk">
+                <Personality template="pclk_v2" version="1.0" instance="lkgHN3bw-wo">
                     <Block location="peri[0].group[1].div_8[0]" locked="true"/>
                     <Parameters>
                         <Param id="fracDivider" value="0"/>
@@ -487,7 +482,7 @@
                         <Param id="startOnReset" value="true"/>
                     </Parameters>
                 </Personality>
-                <Personality template="uart" version="3.0" instance="n4OSVdvPrTQ">
+                <Personality template="uart" version="3.0" instance="cB1RE5-n7bU">
                     <Block location="scb[7]" locked="true">
                         <Aliases>
                             <Alias value="UART"/>
@@ -541,23 +536,23 @@
                         <Param id="inFlash" value="true"/>
                     </Parameters>
                 </Personality>
-                <Personality template="sysclocks" version="3.0" instance="VlFnkglRcWQ">
+                <Personality template="sysclocks" version="3.0" instance="laZwgLcu-Ls">
                     <Block location="srss[0].clock[0]" locked="true"/>
                 </Personality>
-                <Personality template="altsystick" version="3.0" instance="ibHVWnP7cBU">
+                <Personality template="altsystick" version="3.0" instance="eHn59PqGdx8">
                     <Block location="srss[0].clock[0].altsystickclk[0]" locked="true"/>
                     <Parameters>
                         <Param id="interval" value="250000"/>
                         <Param id="sourceClock" value="imo"/>
                     </Parameters>
                 </Personality>
-                <Personality template="bakclk" version="3.0" instance="CXTMhI8CONU">
+                <Personality template="bakclk" version="3.0" instance="AzVUdirgjNY">
                     <Block location="srss[0].clock[0].bakclk[0]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="wco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="eco" version="3.0" instance="2V5YtYBPiAk">
+                <Personality template="eco" version="3.0" instance="1vK5w-ddnrg">
                     <Block location="srss[0].clock[0].eco[0]" locked="true"/>
                     <Parameters>
                         <Param id="accuracyPpm" value="0"/>
@@ -568,14 +563,14 @@
                         <Param id="esr" value="50"/>
                     </Parameters>
                 </Personality>
-                <Personality template="eco_prescaler" version="1.0" instance="uYOOYm0FMgs">
+                <Personality template="eco_prescaler" version="1.0" instance="lC21keShoiE">
                     <Block location="srss[0].clock[0].ecoprescaler[0]" locked="true"/>
                     <Parameters>
                         <Param id="divider" value="488"/>
                         <Param id="fractdivider" value="71"/>
                     </Parameters>
                 </Personality>
-                <Personality template="fastclk" version="2.0" instance="aGkhmfyO1og">
+                <Personality template="fastclk" version="2.0" instance="tlIr2BvWmEc">
                     <Block location="srss[0].clock[0].fastclk[0]" locked="true"/>
                     <Parameters>
                         <Param id="divider" value="1"/>
@@ -583,7 +578,7 @@
                         <Param id="intDivider" value="1"/>
                     </Parameters>
                 </Personality>
-                <Personality template="fll" version="4.0" instance="s5nYyAzcWkY">
+                <Personality template="fll" version="4.0" instance="SIMJO11nH0Y">
                     <Block location="srss[0].clock[0].fll[0]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
@@ -591,98 +586,150 @@
                         <Param id="enableOutputDivider" value="false"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="_AaTYM8F8nA">
+                <Personality template="hfclk" version="4.0" instance="X0YpoOWTpCU">
                     <Block location="srss[0].clock[0].hfclk[0]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="6"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="IO6LiNyvv3M">
+                <Personality template="hfclk" version="4.0" instance="RNI6wMVj1QE">
                     <Block location="srss[0].clock[0].hfclk[1]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="1"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="8el-XOBfmLg">
+                <Personality template="hfclk" version="4.0" instance="KzSLdyv2GIs">
                     <Block location="srss[0].clock[0].hfclk[2]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="J4uDo0USPf8">
+                <Personality template="hfclk" version="4.0" instance="NEGECi8ozTQ">
                     <Block location="srss[0].clock[0].hfclk[3]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="smoin5KP7AY">
+                <Personality template="hfclk" version="4.0" instance="6j56dzgrQNc">
                     <Block location="srss[0].clock[0].hfclk[4]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="2"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="0L-BSUan14s">
+                <Personality template="hfclk" version="4.0" instance="iBDaO_EuG90">
                     <Block location="srss[0].clock[0].hfclk[5]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="fYCn_-AQu3Y">
+                <Personality template="hfclk" version="4.0" instance="xGcAxgXWNXs">
                     <Block location="srss[0].clock[0].hfclk[6]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="zkxM953ELlc">
+                <Personality template="hfclk" version="4.0" instance="-mWYOA-S0LI">
                     <Block location="srss[0].clock[0].hfclk[7]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="Q0qUw2emQcg">
+                <Personality template="hfclk" version="4.0" instance="N9CYw-BzU54">
                     <Block location="srss[0].clock[0].hfclk[8]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="3"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="jEi_Q5tQ1_Q">
+                <Personality template="hfclk" version="4.0" instance="f7qWTH2mUn4">
                     <Block location="srss[0].clock[0].hfclk[9]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="3"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="jXcDVzfbFYI">
+                <Personality template="hfclk" version="4.0" instance="2_v-8P5NHdY">
                     <Block location="srss[0].clock[0].hfclk[10]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="4"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="to9mkNhocjM">
+                <Personality template="hfclk" version="4.0" instance="gJBaw-Lpkk0">
                     <Block location="srss[0].clock[0].hfclk[11]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk_t2g2d6m" version="1.0" instance="tXGMhjtTy34">
+                <Personality template="hfclk" version="4.0" instance="iKcNV1-5UZ8">
                     <Block location="srss[0].clock[0].hfclk[12]" locked="true"/>
                     <Parameters>
+                        <Param id="ClkHfCsv" value="false"/>
+                        <Param id="accuracyCsv" value="99"/>
+                        <Param id="actionCsv" value="FAULT"/>
                         <Param id="divider" value="1"/>
+                        <Param id="sourceClockCsv" value="IMO"/>
                         <Param id="sourceClockNumber" value="0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="hfclk" version="3.0" instance="9JTgIIQSa7g">
+                <Personality template="hfclk" version="4.0" instance="AgRxZgh5jic">
                     <Block location="srss[0].clock[0].hfclk[13]" locked="true"/>
                     <Parameters>
                         <Param id="ClkHfCsv" value="false"/>
@@ -693,25 +740,25 @@
                         <Param id="sourceClockNumber" value="9"/>
                     </Parameters>
                 </Personality>
-                <Personality template="ilo" version="3.0" instance="wugfL0hiPsU">
+                <Personality template="ilo" version="3.0" instance="3TvQGDVyP2A">
                     <Block location="srss[0].clock[0].ilo[0]" locked="true"/>
                     <Parameters>
                         <Param id="hibernate" value="true"/>
                     </Parameters>
                 </Personality>
-                <Personality template="ilo" version="3.0" instance="DkygVMkuq5k">
+                <Personality template="ilo" version="3.0" instance="Wrp7TvT90o4">
                     <Block location="srss[0].clock[0].ilo[1]" locked="true"/>
                     <Parameters>
                         <Param id="hibernate" value="true"/>
                     </Parameters>
                 </Personality>
-                <Personality template="imo" version="3.0" instance="cW8IHkjrn7Q">
+                <Personality template="imo" version="3.0" instance="YCS0TsA5eb0">
                     <Block location="srss[0].clock[0].imo[0]" locked="true"/>
                     <Parameters>
                         <Param id="trim" value="1"/>
                     </Parameters>
                 </Personality>
-                <Personality template="lfclk" version="3.0" instance="8CVrtBIyTpE">
+                <Personality template="lfclk" version="3.0" instance="MTqebbJoct8">
                     <Block location="srss[0].clock[0].lfclk[0]" locked="true"/>
                     <Parameters>
                         <Param id="ClkLfCsv" value="false"/>
@@ -720,99 +767,99 @@
                         <Param id="sourceClockCsv" value="IMO"/>
                     </Parameters>
                 </Personality>
-                <Personality template="mxs40memclk" version="1.0" instance="1Q_Bv3sXPJo">
+                <Personality template="mxs40memclk" version="1.0" instance="6OBPWVtj6P4">
                     <Block location="srss[0].clock[0].memclk[0]" locked="true"/>
                     <Parameters>
                         <Param id="divider" value="1"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="sufntdUqsS8">
+                <Personality template="pathmux" version="3.0" instance="bVHUXuMec80">
                     <Block location="srss[0].clock[0].pathmux[0]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="imo"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="TgNV_IvP-74">
+                <Personality template="pathmux" version="3.0" instance="VV7hSyzUjBc">
                     <Block location="srss[0].clock[0].pathmux[1]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="UeJXAZ0OrRg">
+                <Personality template="pathmux" version="3.0" instance="4b0FAU6BAOk">
                     <Block location="srss[0].clock[0].pathmux[2]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="uHxBADjbeeA">
+                <Personality template="pathmux" version="3.0" instance="Dc58Z0tcaGA">
                     <Block location="srss[0].clock[0].pathmux[3]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="oU0rAAjLtzU">
+                <Personality template="pathmux" version="3.0" instance="AG2EiJQ130k">
                     <Block location="srss[0].clock[0].pathmux[4]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="6UG5egHkNSc">
+                <Personality template="pathmux" version="3.0" instance="vduTnsP3grI">
                     <Block location="srss[0].clock[0].pathmux[5]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="6Tcz-dkWRFc">
+                <Personality template="pathmux" version="3.0" instance="i1xh6HhXu5k">
                     <Block location="srss[0].clock[0].pathmux[6]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="GLEhsDG39RE">
+                <Personality template="pathmux" version="3.0" instance="erD9iX3mu9I">
                     <Block location="srss[0].clock[0].pathmux[7]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="5NJuvpZ7oD0">
+                <Personality template="pathmux" version="3.0" instance="CxM2Ydm_3Os">
                     <Block location="srss[0].clock[0].pathmux[8]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="eco"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="hACA2WxhW_I">
+                <Personality template="pathmux" version="3.0" instance="M_tXuqVEYg0">
                     <Block location="srss[0].clock[0].pathmux[9]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="ilo0"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pathmux" version="3.0" instance="o_hzEIenM4I">
+                <Personality template="pathmux" version="3.0" instance="LBCCxzR472Y">
                     <Block location="srss[0].clock[0].pathmux[10]" locked="true"/>
                     <Parameters>
                         <Param id="sourceClock" value="imo"/>
                     </Parameters>
                 </Personality>
-                <Personality template="periclk" version="2.0" instance="HI0PUq8TFEI">
+                <Personality template="periclk" version="2.0" instance="ISHkNWLXJ8E">
                     <Block location="srss[0].clock[0].periclk[0]" locked="true"/>
                     <Parameters>
                         <Param id="divider" value="2"/>
                     </Parameters>
                 </Personality>
-                <Personality template="mxs40pll400" version="1.0" instance="mylck0C3oZE">
+                <Personality template="mxs40pll400" version="1.0" instance="9bzMBP1fKeE">
                     <Block location="srss[0].clock[0].pll400m[0]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
                         <Param id="desiredFrequency" value="240.000"/>
                     </Parameters>
                 </Personality>
-                <Personality template="mxs40pll400" version="1.0" instance="Yx6qFZXWwJg">
+                <Personality template="mxs40pll400" version="1.0" instance="uGLlr0v1LHM">
                     <Block location="srss[0].clock[0].pll400m[1]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
                         <Param id="desiredFrequency" value="200.000"/>
                     </Parameters>
                 </Personality>
-                <Personality template="mxs40pll400" version="1.0" instance="IU-rwZjGZ9I">
+                <Personality template="mxs40pll400" version="1.0" instance="Hg3GNm1MvJQ">
                     <Block location="srss[0].clock[0].pll400m[2]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="manual"/>
@@ -826,21 +873,21 @@
                         <Param id="sscgEn" value="false"/>
                     </Parameters>
                 </Personality>
-                <Personality template="mxs40pll400" version="1.0" instance="xO9i22X7rQI">
+                <Personality template="mxs40pll400" version="1.0" instance="j_h27psS9yo">
                     <Block location="srss[0].clock[0].pll400m[3]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
                         <Param id="desiredFrequency" value="200.000"/>
                     </Parameters>
                 </Personality>
-                <Personality template="mxs40pll400" version="1.0" instance="7az9Q1puSFM">
+                <Personality template="mxs40pll400" version="1.0" instance="A3rL3x2fhfc">
                     <Block location="srss[0].clock[0].pll400m[4]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
                         <Param id="desiredFrequency" value="224.000"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pll" version="3.0" instance="M-ckOuQXfbA">
+                <Personality template="pll" version="3.0" instance="dC7H_XpeBRU">
                     <Block location="srss[0].clock[0].pll[0]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
@@ -849,7 +896,7 @@
                         <Param id="optimization" value="MinPower"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pll" version="3.0" instance="JJJ1-bslXtQ">
+                <Personality template="pll" version="3.0" instance="l2jd0tYmFTY">
                     <Block location="srss[0].clock[0].pll[1]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
@@ -858,7 +905,7 @@
                         <Param id="optimization" value="MinPower"/>
                     </Parameters>
                 </Personality>
-                <Personality template="pll" version="3.0" instance="w5OgcZ1I5gM">
+                <Personality template="pll" version="3.0" instance="1MUje9y0sNw">
                     <Block location="srss[0].clock[0].pll[2]" locked="true"/>
                     <Parameters>
                         <Param id="configuration" value="auto"/>
@@ -867,16 +914,16 @@
                         <Param id="optimization" value="MinPower"/>
                     </Parameters>
                 </Personality>
-                <Personality template="slowclk" version="2.0" instance="dPZEc6NvHTQ">
+                <Personality template="slowclk" version="2.0" instance="BjPsbO7Gc-w">
                     <Block location="srss[0].clock[0].slowclk[0]" locked="true"/>
                     <Parameters>
-                        <Param id="divider" value="1"/>
+                        <Param id="divider" value="2"/>
                     </Parameters>
                 </Personality>
-                <Personality template="timerclk" version="3.0" instance="YQHyG5W9Jmg">
+                <Personality template="timerclk" version="3.0" instance="JN2f5n5HZb0">
                     <Block location="srss[0].clock[0].timerclk[0]" locked="true"/>
                 </Personality>
-                <Personality template="wco" version="3.0" instance="523-aWf11aY">
+                <Personality template="wco" version="3.0" instance="a0GE9qaas0M">
                     <Block location="srss[0].clock[0].wco[0]" locked="true"/>
                     <Parameters>
                         <Param id="accuracyPpm" value="150"/>
@@ -887,7 +934,7 @@
                         <Param id="lossWindow" value="CY_SYSCLK_CSV_LOSS_4_CYCLES"/>
                     </Parameters>
                 </Personality>
-                <Personality template="power_v3" version="1.0" instance="EUNIW338_UQ">
+                <Personality template="power_v3" version="1.0" instance="jGmcYvz_Gsw">
                     <Block location="srss[0].power[0]" locked="true"/>
                     <Parameters>
                         <Param id="deepsleepLatency" value="0"/>
@@ -900,6 +947,39 @@
                         <Param id="vdddMv" value="3300"/>
                         <Param id="vddio0Mv" value="3300"/>
                         <Param id="vddio1Mv" value="3300"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="mxs40timercounter_ver2" version="1.0" instance="0kEgD3X_9Ac">
+                    <Block location="tcpwm[0].group[0].cnt[0]" locked="true">
+                        <Aliases>
+                            <Alias value="TCPWM_TIMER"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="Capture0Input" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="Capture1Input" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="ClockPrescaler" value="CY_TCPWM_COUNTER_PRESCALER_DIVBY_1"/>
+                        <Param id="Compare0" value="16384"/>
+                        <Param id="Compare1" value="16384"/>
+                        <Param id="Compare2" value="16384"/>
+                        <Param id="Compare3" value="16384"/>
+                        <Param id="CompareOrCapture" value="CY_TCPWM_COUNTER_MODE_CAPTURE"/>
+                        <Param id="CountDirection" value="CY_TCPWM_COUNTER_COUNT_UP"/>
+                        <Param id="CountInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="EnableCompare0Swap" value="false"/>
+                        <Param id="EnableCompare1Swap" value="false"/>
+                        <Param id="InterruptCC0" value="false"/>
+                        <Param id="InterruptCC1" value="false"/>
+                        <Param id="InterruptTC" value="true"/>
+                        <Param id="Period" value="9999"/>
+                        <Param id="ReloadInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="RunMode" value="CY_TCPWM_COUNTER_CONTINUOUS"/>
+                        <Param id="StartInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="StopInput" value="CY_TCPWM_INPUT_DISABLED"/>
+                        <Param id="gf_enable" value="false"/>
+                        <Param id="inFlash" value="true"/>
+                        <Param id="trigger0Event" value="CY_TCPWM_CNT_TRIGGER_ON_DISABLED"/>
+                        <Param id="trigger1Event" value="CY_TCPWM_CNT_TRIGGER_ON_DISABLED"/>
                     </Parameters>
                 </Personality>
             </BlockConfig>
@@ -935,6 +1015,10 @@
                 <Net>
                     <Port name="ioss[0].port[1].pin[3].digital_inout[0]"/>
                     <Port name="scb[7].uart_tx[0]"/>
+                </Net>
+                <Net>
+                    <Port name="peri[0].group[0].div_16[0].clk[0]"/>
+                    <Port name="tcpwm[0].group[0].cnt[0].clock[0]"/>
                 </Net>
                 <Net>
                     <Port name="peri[0].group[1].div_8[0].clk[0]"/>
